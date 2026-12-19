@@ -1,0 +1,17 @@
+[project]
+name = "ulti-fastapi-docker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Yong Lee" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+ulti-fastapi-docker = "ulti_fastapi_docker:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
