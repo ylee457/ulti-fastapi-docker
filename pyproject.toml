@@ -7,7 +7,10 @@ authors = [
     { name = "Yong Lee" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "cryptography>=51.0.1",
+    "pytest>=9.2.0",
+]
 
 [project.scripts]
 ulti-fastapi-docker = "ulti_fastapi_docker:main"

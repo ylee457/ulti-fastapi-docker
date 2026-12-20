@@ -13,4 +13,5 @@ wheels/
 .venv315
 
 # others
-dev-notes.txt
+.DS_Store
+.vscode
